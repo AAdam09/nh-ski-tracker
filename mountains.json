@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T13:14:32.812Z",
+  "lastUpdated": "2026-12-25T19:26:44.970Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -501,7 +501,7 @@
       "vertical": "1,100 ft",
       "pass": "INDY",
       "image": "images/black-mtn.jpg",
-      "conditions": "Machine Groomed",
+      "conditions": "Groomed",
       "snow24h": 0,
       "baseDepth": 50,
       "trailsOpen": 10,
@@ -534,16 +534,10 @@
       "trails": [],
       "lifts": [],
       "openTrailNames": [
-        "Upper Maple Slalom",
-        "Maple Slalom",
+        "Sugarbush",
+        "Juniper",
         "Chute",
-        "Really Flat",
-        "Fluffy Cow",
-        "Upper Jackson Standard",
-        "Middle Roller Coaster",
-        "Lower Sun Valley",
-        "East Bowl",
-        "Drop Off"
+        "Lower Maple Slalom"
       ],
       "openLiftNames": []
     },
