@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T01:41:08.959Z",
+  "lastUpdated": "2026-12-25T13:14:32.812Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -51,21 +51,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 12,
       "baseDepth": 24,
-      "trailsOpen": 5,
+      "trailsOpen": 22,
       "trailsTotal": 73,
-      "liftsOpen": 2,
+      "liftsOpen": 5,
       "liftsTotal": 14,
       "breakdown": {
         "easy": [
-          1,
+          5,
           15
         ],
         "intermediate": [
-          2,
+          8,
           26
         ],
         "expert": [
-          1,
+          5,
           17
         ],
         "parks": [
@@ -92,21 +92,21 @@
       "conditions": "Variable Conditions",
       "snow24h": 5,
       "baseDepth": 18,
-      "trailsOpen": 6,
+      "trailsOpen": 1,
       "trailsTotal": 103,
       "liftsOpen": 2,
       "liftsTotal": 8,
       "breakdown": {
         "easy": [
-          1,
+          0,
           23
         ],
         "intermediate": [
-          3,
+          0,
           46
         ],
         "expert": [
-          2,
+          0,
           29
         ],
         "parks": [
@@ -122,11 +122,6 @@
       "trails": [],
       "lifts": [],
       "openTrailNames": [
-        "Big Ben",
-        "Bigger Ben",
-        "Ben",
-        "Outer Bounds",
-        "Sawyer's Swoop",
         "Rosebrook Meadow"
       ],
       "openLiftNames": []
@@ -507,7 +502,7 @@
       "pass": "INDY",
       "image": "images/black-mtn.jpg",
       "conditions": "Machine Groomed",
-      "snow24h": 8,
+      "snow24h": 0,
       "baseDepth": 50,
       "trailsOpen": 10,
       "trailsTotal": 45,
