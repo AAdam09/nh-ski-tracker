@@ -5,7 +5,7 @@ let activeTab = 'map';
 let modalFilter = 'ALL';
 let leafletMap = null;
 
-const SVG_FALLBACK = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300' viewBox='0 0 600 300'%3E%3Crect width='600' height='300' fill='%231e293b'/%3E%3Cpolygon points='0,300 180,95 340,300' fill='%23334155'/%3E%3Cpolygon points='210,300 410,70 600,300' fill='%23475569'/%3E%3Cpolygon points='180,95 145,135 170,128 180,142 195,125 215,135' fill='%23f8fafc'/%3E%3Cpolygon points='410,70 368,120 395,112 410,128 428,108 452,120' fill='%23f8fafc'/%3E%3C/svg%3E";
+const SVG_FALLBACK = "data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='600' height='300' viewBox='0 0 600 300'%3E%3Crect width='600' height='300' fill='%231e293b'/%3E%3Cpolygon points='0,300 180,95 340,300' fill='%23334155'/%3E%3Cpolygon points='210,300 410,70 600,300' fill='%23475569'/%3E%3Cpolygon points='180,95 145,135 170,128 180,142 195,125 215,135' fill='%23f8fafc'/%3E%3Cpolygon points='410,70 368,120 395,112 410,128 428,108 452,120' fill='%23f8fafc'/%3E%3C/svg%3E";
 
 const RESORT_COORDS = {
   'Cannon Mountain': [44.1565, -71.6984],
@@ -27,6 +27,40 @@ const RESORT_COORDS = {
   'Whaleback Mountain': [43.6014, -72.1819],
   'McIntyre Ski Area': [43.0053, -71.4403]
 };
+
+function rotateCoord([lat, lon], [cLat, cLon], rad) {
+  if (!rad) return [lat, lon];
+  const cos = Math.cos(rad);
+  const sin = Math.sin(rad);
+  const latScale = Math.cos((cLat * Math.PI) / 180);
+  const dx = (lon - cLon) * latScale;
+  const dy = lat - cLat;
+  const rx = dx * cos - dy * sin;
+  const ry = dx * sin + dy * cos;
+  return [cLat + ry, cLon + rx / latScale];
+}
+
+// Automatically compute rotation angle (radians) from chairlift bottom->top vectors so summits sit at the TOP
+function computeUphillRotationRad(rawFeatures, [cLat, cLon]) {
+  const lifts = rawFeatures.filter(f => f.type === 'lift' && f.coords && f.coords.length >= 2);
+  if (lifts.length === 0) return 0;
+
+  const latScale = Math.cos((cLat * Math.PI) / 180);
+  let sumDx = 0;
+  let sumDy = 0;
+
+  lifts.forEach(l => {
+    const base = l.coords[0];
+    const summit = l.coords[l.coords.length - 1];
+    sumDx += (summit[1] - base[1]) * latScale;
+    sumDy += (summit[0] - base[0]);
+  });
+
+  if (Math.hypot(sumDx, sumDy) < 0.0001) return 0;
+
+  const currentAngle = Math.atan2(sumDy, sumDx);
+  return Math.PI / 2 - currentAngle;
+}
 
 async function initApp() {
   try {
@@ -294,19 +328,17 @@ function isTrailMatch(osmName, openList) {
 function getMountainRoster(mountain) {
   const center = RESORT_COORDS[mountain.name] || [44.0, -71.5];
 
-  // Keep OSM's original GPS coordinates. Leaflet will project them onto the map.
-  // Check every point, not only the first point, so reversed ways are not missed.
-  const nearby = allTrailShapes.filter(f => {
-    if (!Array.isArray(f.coords) || f.coords.length < 2) return false;
-
-    return f.coords.some(point => {
-      if (!Array.isArray(point) || point.length < 2) return false;
-      const [lat, lon] = point;
-      return Number.isFinite(lat) && Number.isFinite(lon) &&
-        Math.abs(lat - center[0]) < 0.024 &&
-        Math.abs(lon - center[1]) < 0.032;
-    });
+  const rawNearby = allTrailShapes.filter(f => {
+    const [lat, lon] = f.coords[0];
+    return Math.abs(lat - center[0]) < 0.020 && Math.abs(lon - center[1]) < 0.028;
   });
+
+  const uphillRad = computeUphillRotationRad(rawNearby, center);
+
+  const nearby = rawNearby.map(f => ({
+    ...f,
+    coords: f.coords.map(c => rotateCoord(c, center, uphillRad))
+  }));
 
   const openList = mountain.openTrailNames || [];
   const JUNK_WORDS = /contact us|help center|lost & found|policies|safety|privacy|careers|terms|faq|cookie|accessibility|about us|events|tickets/i;
@@ -494,13 +526,8 @@ function renderTerrainMap(mountain) {
     doubleClickZoom: true,
     touchZoom: true,
     dragging: true,
-    attributionControl: true
+    attributionControl: false
   }).setView(center, 14);
-
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19,
-    attribution: '&copy; OpenStreetMap contributors'
-  }).addTo(leafletMap);
 
   const { nearby, trails, lifts } = getMountainRoster(mountain);
   const allPoints = [];
