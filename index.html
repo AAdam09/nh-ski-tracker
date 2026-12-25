@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkiNH — New Hampshire Ski Conditions & Terrain</title>
+  <link rel="stylesheet" href="lib/leaflet.css" />
+  <script src="lib/leaflet.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="topoCanvas"></canvas>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <div class="kicker">New Hampshire Ski Conditions & Terrain</div>
+        <h1>New Hampshire Ski Report</h1>
+      </div>
+      <div class="status-tag">
+        <span class="live-dot"></span>
+        <span id="lastUpdated">SYNCING REPORT...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="summary-bar" id="summaryBar"></section>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Filter by mountain or town..." />
+      <select id="passFilter">
+        <option value="ALL">All Pass Affiliations</option>
+        <option value="INDEPENDENT">Independent</option>
+        <option value="INDY">Indy Pass</option>
+        <option value="IKON">Ikon Pass</option>
+        <option value="EPIC">Epic Pass</option>
+      </select>
+      <select id="sortSelect">
+        <option value="pct">Sort: % Terrain Open</option>
+        <option value="snow">Sort: 24h Snowfall</option>
+        <option value="price">Sort: Day Ticket Rate</option>
+      </select>
+    </div>
+
+    <div class="grid" id="mountainGrid"></div>
+  </main>
+
+      <!-- Trail & Lift Detail Modal -->
+  <div id="resortModal" class="modal-backdrop hidden">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div class="kicker" id="modalMeta">REGION // PASS</div>
+          <h2 id="modalTitle">Mountain Name</h2>
+        </div>
+        <button id="closeModal" class="modal-close" aria-label="Close modal">ESC / ✕</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="map">Terrain Map</button>
+        <button class="tab-btn" data-tab="trails">Trails (<span id="modalTrailCount">0</span>)</button>
+        <button class="tab-btn" data-tab="lifts">Lifts (<span id="modalLiftCount">0</span>)</button>
+      </div>
+
+      <!-- Modal Trail Filters -->
+      <div id="modalFilterBar" class="modal-filters">
+        <input type="text" id="modalSearch" placeholder="Find a specific trail..." />
+        <div class="filter-pills">
+          <button class="pill-btn active" data-filter="ALL">All</button>
+          <button class="pill-btn" data-filter="OPEN">Open Only</button>
+          <button class="pill-btn" data-filter="GROOMED">Groomed</button>
+          <button class="pill-btn" data-filter="easy">● Easy</button>
+          <button class="pill-btn" data-filter="inter">■ Inter</button>
+          <button class="pill-btn" data-filter="expert">◆ Expert</button>
+        </div>
+      </div>
+
+      <div id="modalBody" class="modal-body"></div>
+
+      <div class="modal-footer">
+        <a id="modalMapLink" href="#" target="_blank" class="btn btn-map">Official Trail Map</a>
+        <a id="modalSiteLink" href="#" target="_blank" class="btn btn-site">Resort Website</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

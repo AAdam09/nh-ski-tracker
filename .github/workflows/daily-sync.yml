@@ -1,0 +1,39 @@
+name: Daily NH Ski Conditions Sync
+
+on:
+  schedule:
+    # Runs automatically every morning at 6:30 AM EST (11:30 UTC) and 8:30 AM EST (13:30 UTC)
+    - cron: '30 11 * * *'
+    - cron: '30 13 * * *'
+  workflow_dispatch: # Allows you to click "Run workflow" manually anytime on GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update-conditions:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies and Playwright Chromium
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Run live NH ski scraper
+        run: node update.js
+
+      - name: Commit and push updated mountains.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@github.com"
+          git add mountains.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update NH ski conditions" && git push)
