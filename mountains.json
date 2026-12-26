@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T19:26:44.970Z",
+  "lastUpdated": "2026-12-26T12:17:34.920Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -7,24 +7,24 @@
       "vertical": "2,180 ft",
       "pass": "INDY",
       "image": "images/cannon.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Variable Conditions",
       "snow24h": 0,
       "baseDepth": 16,
-      "trailsOpen": 0,
-      "trailsTotal": 97,
-      "liftsOpen": 0,
-      "liftsTotal": 10,
+      "trailsOpen": 12,
+      "trailsTotal": 98,
+      "liftsOpen": 4,
+      "liftsTotal": 9,
       "breakdown": {
         "easy": [
-          0,
+          2,
           20
         ],
         "intermediate": [
-          0,
+          6,
           45
         ],
         "expert": [
-          0,
+          4,
           32
         ],
         "parks": [
@@ -51,9 +51,9 @@
       "conditions": "Machine Groomed",
       "snow24h": 12,
       "baseDepth": 24,
-      "trailsOpen": 22,
+      "trailsOpen": 25,
       "trailsTotal": 73,
-      "liftsOpen": 5,
+      "liftsOpen": 8,
       "liftsTotal": 14,
       "breakdown": {
         "easy": [
@@ -61,11 +61,11 @@
           15
         ],
         "intermediate": [
-          8,
+          9,
           26
         ],
         "expert": [
-          5,
+          6,
           17
         ],
         "parks": [
@@ -122,7 +122,7 @@
       "trails": [],
       "lifts": [],
       "openTrailNames": [
-        "Rosebrook Meadow"
+        "Cascade"
       ],
       "openLiftNames": []
     },
@@ -132,24 +132,24 @@
       "vertical": "2,020 ft",
       "pass": "INDY",
       "image": "images/waterville.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 5,
-      "baseDepth": 40,
-      "trailsOpen": 0,
+      "baseDepth": 20,
+      "trailsOpen": 18,
       "trailsTotal": 62,
-      "liftsOpen": 0,
-      "liftsTotal": 11,
+      "liftsOpen": 5,
+      "liftsTotal": 10,
       "breakdown": {
         "easy": [
-          0,
+          3,
           10
         ],
         "intermediate": [
-          0,
+          10,
           36
         ],
         "expert": [
-          0,
+          5,
           16
         ],
         "parks": [
@@ -214,24 +214,24 @@
       "vertical": "1,750 ft",
       "pass": "EPIC",
       "image": "images/attitash.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 4,
-      "baseDepth": 36,
-      "trailsOpen": 0,
-      "trailsTotal": 68,
-      "liftsOpen": 0,
-      "liftsTotal": 8,
+      "baseDepth": 15,
+      "trailsOpen": 5,
+      "trailsTotal": 76,
+      "liftsOpen": 3,
+      "liftsTotal": 9,
       "breakdown": {
         "easy": [
-          0,
+          1,
           14
         ],
         "intermediate": [
-          0,
+          2,
           34
         ],
         "expert": [
-          0,
+          1,
           20
         ],
         "parks": [
@@ -255,24 +255,24 @@
       "vertical": "1,400 ft",
       "pass": "INDEPENDENT",
       "image": "images/gunstock.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 0,
       "baseDepth": 24,
-      "trailsOpen": 0,
-      "trailsTotal": 52,
-      "liftsOpen": 0,
+      "trailsOpen": 7,
+      "trailsTotal": 49,
+      "liftsOpen": 3,
       "liftsTotal": 8,
       "breakdown": {
         "easy": [
-          0,
+          1,
           9
         ],
         "intermediate": [
-          0,
+          4,
           28
         ],
         "expert": [
-          0,
+          2,
           12
         ],
         "parks": [
@@ -287,7 +287,14 @@
       "websiteUrl": "https://gunstock.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [],
+      "openTrailNames": [
+        "Upper Gunsmoke",
+        "Upper Recoil",
+        "Peepsight",
+        "Middle Gunsmoke",
+        "Lower Gunsmoke",
+        "Musket"
+      ],
       "openLiftNames": []
     },
     {
@@ -337,24 +344,24 @@
       "vertical": "1,200 ft",
       "pass": "INDEPENDENT",
       "image": "images/cranmore.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 3,
-      "baseDepth": 34,
-      "trailsOpen": 0,
-      "trailsTotal": 56,
-      "liftsOpen": 0,
+      "baseDepth": 12,
+      "trailsOpen": 3,
+      "trailsTotal": 60,
+      "liftsOpen": 5,
       "liftsTotal": 7,
       "breakdown": {
         "easy": [
-          0,
+          1,
           17
         ],
         "intermediate": [
-          0,
+          1,
           25
         ],
         "expert": [
-          0,
+          1,
           14
         ],
         "parks": [
@@ -378,24 +385,24 @@
       "vertical": "1,250 ft",
       "pass": "INDY",
       "image": "images/ragged.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 3,
-      "baseDepth": 34,
-      "trailsOpen": 0,
+      "baseDepth": 50,
+      "trailsOpen": 10,
       "trailsTotal": 57,
-      "liftsOpen": 0,
-      "liftsTotal": 6,
+      "liftsOpen": 3,
+      "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          0,
+          3,
           16
         ],
         "intermediate": [
-          0,
+          4,
           25
         ],
         "expert": [
-          0,
+          3,
           16
         ],
         "parks": [
@@ -419,24 +426,24 @@
       "vertical": "770 ft",
       "pass": "INDY",
       "image": "images/pats-peak.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 2,
-      "baseDepth": 30,
-      "trailsOpen": 0,
+      "baseDepth": 18,
+      "trailsOpen": 5,
       "trailsTotal": 28,
-      "liftsOpen": 0,
+      "liftsOpen": 5,
       "liftsTotal": 11,
       "breakdown": {
         "easy": [
-          0,
+          2,
           11
         ],
         "intermediate": [
-          0,
+          2,
           9
         ],
         "expert": [
-          0,
+          1,
           8
         ],
         "parks": [
@@ -460,24 +467,24 @@
       "vertical": "1,016 ft",
       "pass": "EPIC",
       "image": "images/crotched.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Variable Conditions",
       "snow24h": 2,
-      "baseDepth": 30,
-      "trailsOpen": 0,
-      "trailsTotal": 25,
-      "liftsOpen": 0,
+      "baseDepth": 6,
+      "trailsOpen": 4,
+      "trailsTotal": 26,
+      "liftsOpen": 2,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          0,
+          1,
           7
         ],
         "intermediate": [
-          0,
+          4,
           25
         ],
         "expert": [
-          0,
+          1,
           7
         ],
         "parks": [
@@ -492,7 +499,12 @@
       "websiteUrl": "https://crotchedmtn.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [],
+      "openTrailNames": [
+        "Galaxy",
+        "Launch Pad",
+        "Lower Meteor",
+        "Moonwalk"
+      ],
       "openLiftNames": []
     },
     {
@@ -504,7 +516,7 @@
       "conditions": "Groomed",
       "snow24h": 0,
       "baseDepth": 50,
-      "trailsOpen": 10,
+      "trailsOpen": 11,
       "trailsTotal": 45,
       "liftsOpen": 3,
       "liftsTotal": 5,
@@ -533,12 +545,7 @@
       "websiteUrl": "https://blackmt.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [
-        "Sugarbush",
-        "Juniper",
-        "Chute",
-        "Lower Maple Slalom"
-      ],
+      "openTrailNames": [],
       "openLiftNames": []
     },
     {
@@ -547,24 +554,24 @@
       "vertical": "350 ft",
       "pass": "INDY",
       "image": "images/king-pine.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 3,
-      "baseDepth": 34,
-      "trailsOpen": 0,
+      "baseDepth": 8,
+      "trailsOpen": 3,
       "trailsTotal": 17,
-      "liftsOpen": 0,
-      "liftsTotal": 5,
+      "liftsOpen": 2,
+      "liftsTotal": 6,
       "breakdown": {
         "easy": [
-          0,
+          1,
           8
         ],
         "intermediate": [
-          0,
+          1,
           5
         ],
         "expert": [
-          0,
+          1,
           4
         ],
         "parks": [
@@ -629,24 +636,24 @@
       "vertical": "1,400 ft",
       "pass": "INDY",
       "image": "images/tenney.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 4,
-      "baseDepth": 28,
-      "trailsOpen": 0,
-      "trailsTotal": 48,
-      "liftsOpen": 0,
+      "baseDepth": 12,
+      "trailsOpen": 4,
+      "trailsTotal": 53,
+      "liftsOpen": 1,
       "liftsTotal": 4,
       "breakdown": {
         "easy": [
-          0,
+          1,
           12
         ],
         "intermediate": [
-          0,
+          2,
           21
         ],
         "expert": [
-          0,
+          1,
           15
         ],
         "parks": [
@@ -711,20 +718,20 @@
       "vertical": "169 ft",
       "pass": "INDEPENDENT",
       "image": "images/mcintyre.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 1,
-      "baseDepth": 24,
-      "trailsOpen": 0,
+      "baseDepth": 12,
+      "trailsOpen": 2,
       "trailsTotal": 11,
-      "liftsOpen": 0,
-      "liftsTotal": 11,
+      "liftsOpen": 2,
+      "liftsTotal": 4,
       "breakdown": {
         "easy": [
-          0,
+          1,
           6
         ],
         "intermediate": [
-          0,
+          1,
           4
         ],
         "expert": [
