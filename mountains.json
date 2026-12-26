@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:17:34.920Z",
+  "lastUpdated": "2026-12-26T16:58:35.703Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -89,24 +89,24 @@
       "vertical": "1,500 ft",
       "pass": "INDEPENDENT",
       "image": "images/bretton-woods.jpg",
-      "conditions": "Variable Conditions",
+      "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 18,
-      "trailsOpen": 1,
+      "trailsOpen": 13,
       "trailsTotal": 103,
-      "liftsOpen": 2,
+      "liftsOpen": 5,
       "liftsTotal": 8,
       "breakdown": {
         "easy": [
-          0,
+          3,
           23
         ],
         "intermediate": [
-          0,
+          6,
           46
         ],
         "expert": [
-          0,
+          4,
           29
         ],
         "parks": [
@@ -122,7 +122,17 @@
       "trails": [],
       "lifts": [],
       "openTrailNames": [
-        "Cascade"
+        "Cascade",
+        "Big Ben",
+        "Bigger Ben",
+        "Ben",
+        "Outer Bounds",
+        "High Ridge",
+        "Upper Swoop",
+        "Sawyer's Swoop",
+        "Rosebrook Meadow",
+        "Snowplay Zone",
+        "Rosebrook Lane"
       ],
       "openLiftNames": []
     },
@@ -135,21 +145,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 20,
-      "trailsOpen": 18,
+      "trailsOpen": 15,
       "trailsTotal": 62,
       "liftsOpen": 5,
       "liftsTotal": 10,
       "breakdown": {
         "easy": [
-          3,
+          2,
           10
         ],
         "intermediate": [
-          10,
+          9,
           36
         ],
         "expert": [
-          5,
+          4,
           16
         ],
         "parks": [
@@ -260,7 +270,7 @@
       "baseDepth": 24,
       "trailsOpen": 7,
       "trailsTotal": 49,
-      "liftsOpen": 3,
+      "liftsOpen": 4,
       "liftsTotal": 8,
       "breakdown": {
         "easy": [
@@ -293,7 +303,8 @@
         "Peepsight",
         "Middle Gunsmoke",
         "Lower Gunsmoke",
-        "Musket"
+        "Musket",
+        "Upper Trigger"
       ],
       "openLiftNames": []
     },
@@ -303,24 +314,24 @@
       "vertical": "1,510 ft",
       "pass": "EPIC",
       "image": "images/sunapee.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 3,
-      "baseDepth": 32,
-      "trailsOpen": 0,
+      "baseDepth": 24,
+      "trailsOpen": 9,
       "trailsTotal": 67,
-      "liftsOpen": 0,
-      "liftsTotal": 8,
+      "liftsOpen": 3,
+      "liftsTotal": 9,
       "breakdown": {
         "easy": [
-          0,
+          2,
           17
         ],
         "intermediate": [
-          0,
+          5,
           34
         ],
         "expert": [
-          0,
+          2,
           16
         ],
         "parks": [
@@ -417,7 +428,9 @@
       "websiteUrl": "https://raggedmountainresort.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [],
+      "openTrailNames": [
+        "Barnyard"
+      ],
       "openLiftNames": []
     },
     {
