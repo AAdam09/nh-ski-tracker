@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T18:22:10.991Z",
+  "lastUpdated": "2026-12-27T17:30:49.484Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -7,16 +7,16 @@
       "vertical": "2,180 ft",
       "pass": "INDY",
       "image": "images/cannon.jpg",
-      "conditions": "Variable Conditions",
+      "conditions": "Machine Groomed",
       "snow24h": 0,
       "baseDepth": 16,
-      "trailsOpen": 12,
+      "trailsOpen": 13,
       "trailsTotal": 98,
       "liftsOpen": 4,
       "liftsTotal": 9,
       "breakdown": {
         "easy": [
-          2,
+          3,
           20
         ],
         "intermediate": [
@@ -51,21 +51,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 12,
       "baseDepth": 24,
-      "trailsOpen": 25,
+      "trailsOpen": 28,
       "trailsTotal": 73,
       "liftsOpen": 8,
       "liftsTotal": 14,
       "breakdown": {
         "easy": [
-          5,
+          6,
           15
         ],
         "intermediate": [
-          9,
+          10,
           26
         ],
         "expert": [
-          6,
+          7,
           17
         ],
         "parks": [
@@ -92,7 +92,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 18,
-      "trailsOpen": 13,
+      "trailsOpen": 14,
       "trailsTotal": 103,
       "liftsOpen": 5,
       "liftsTotal": 8,
@@ -145,21 +145,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 20,
-      "trailsOpen": 15,
+      "trailsOpen": 24,
       "trailsTotal": 62,
       "liftsOpen": 5,
       "liftsTotal": 10,
       "breakdown": {
         "easy": [
-          2,
+          4,
           10
         ],
         "intermediate": [
-          9,
+          14,
           36
         ],
         "expert": [
-          4,
+          6,
           16
         ],
         "parks": [
@@ -183,24 +183,24 @@
       "vertical": "2,112 ft",
       "pass": "EPIC",
       "image": "images/wildcat.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 7,
-      "baseDepth": 45,
-      "trailsOpen": 0,
+      "baseDepth": 12,
+      "trailsOpen": 6,
       "trailsTotal": 48,
-      "liftsOpen": 0,
+      "liftsOpen": 2,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          0,
+          1,
           10
         ],
         "intermediate": [
-          0,
+          6,
           48
         ],
         "expert": [
-          0,
+          2,
           16
         ],
         "parks": [
@@ -215,7 +215,14 @@
       "websiteUrl": "https://skiwildcat.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [],
+      "openTrailNames": [
+        "Cat & Mouse",
+        "Lower Lynx",
+        "Middle Lynx",
+        "Upper Lynx",
+        "Lower Catenary",
+        "Lynx Lair"
+      ],
       "openLiftNames": []
     },
     {
@@ -297,15 +304,7 @@
       "websiteUrl": "https://gunstock.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [
-        "Upper Gunsmoke",
-        "Upper Recoil",
-        "Peepsight",
-        "Middle Gunsmoke",
-        "Lower Gunsmoke",
-        "Musket",
-        "Upper Trigger"
-      ],
+      "openTrailNames": [],
       "openLiftNames": []
     },
     {
@@ -358,21 +357,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 3,
       "baseDepth": 12,
-      "trailsOpen": 3,
+      "trailsOpen": 7,
       "trailsTotal": 60,
       "liftsOpen": 5,
       "liftsTotal": 7,
       "breakdown": {
         "easy": [
-          1,
+          2,
           17
         ],
         "intermediate": [
-          1,
+          3,
           25
         ],
         "expert": [
-          1,
+          2,
           14
         ],
         "parks": [
@@ -442,21 +441,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 2,
       "baseDepth": 18,
-      "trailsOpen": 5,
+      "trailsOpen": 9,
       "trailsTotal": 28,
-      "liftsOpen": 5,
+      "liftsOpen": 6,
       "liftsTotal": 11,
       "breakdown": {
         "easy": [
-          2,
+          4,
           11
         ],
         "intermediate": [
-          2,
+          3,
           9
         ],
         "expert": [
-          1,
+          3,
           8
         ],
         "parks": [
@@ -529,21 +528,21 @@
       "conditions": "Groomed",
       "snow24h": 0,
       "baseDepth": 50,
-      "trailsOpen": 11,
+      "trailsOpen": 12,
       "trailsTotal": 45,
       "liftsOpen": 3,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          3,
+          4,
           14
         ],
         "intermediate": [
-          4,
+          5,
           17
         ],
         "expert": [
-          3,
+          4,
           14
         ],
         "parks": [
