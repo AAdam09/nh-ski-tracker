@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T18:36:04.015Z",
+  "lastUpdated": "2026-12-28T21:40:52.531Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -10,21 +10,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 0,
       "baseDepth": 16,
-      "trailsOpen": 13,
+      "trailsOpen": 0,
       "trailsTotal": 98,
       "liftsOpen": 4,
       "liftsTotal": 9,
       "breakdown": {
         "easy": [
-          3,
+          0,
           20
         ],
         "intermediate": [
-          6,
+          0,
           45
         ],
         "expert": [
-          4,
+          0,
           32
         ],
         "parks": [
@@ -51,7 +51,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 12,
       "baseDepth": 24,
-      "trailsOpen": 28,
+      "trailsOpen": 27,
       "trailsTotal": 73,
       "liftsOpen": 8,
       "liftsTotal": 14,
@@ -65,7 +65,7 @@
           26
         ],
         "expert": [
-          7,
+          6,
           17
         ],
         "parks": [
@@ -145,7 +145,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 20,
-      "trailsOpen": 24,
+      "trailsOpen": 25,
       "trailsTotal": 62,
       "liftsOpen": 5,
       "liftsTotal": 10,
@@ -155,7 +155,7 @@
           10
         ],
         "intermediate": [
-          14,
+          15,
           36
         ],
         "expert": [
@@ -188,7 +188,7 @@
       "baseDepth": 12,
       "trailsOpen": 6,
       "trailsTotal": 48,
-      "liftsOpen": 2,
+      "liftsOpen": 3,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
@@ -310,7 +310,8 @@
         "Peepsight",
         "Middle Gunsmoke",
         "Lower Gunsmoke",
-        "Musket"
+        "Musket",
+        "Upper Trigger"
       ],
       "openLiftNames": []
     },
@@ -445,24 +446,24 @@
       "vertical": "770 ft",
       "pass": "INDY",
       "image": "images/pats-peak.jpg",
-      "conditions": "Machine Groomed",
+      "conditions": "Closed Today (Weather)",
       "snow24h": 2,
       "baseDepth": 18,
-      "trailsOpen": 9,
+      "trailsOpen": 0,
       "trailsTotal": 28,
-      "liftsOpen": 6,
+      "liftsOpen": 0,
       "liftsTotal": 11,
       "breakdown": {
         "easy": [
-          4,
+          0,
           11
         ],
         "intermediate": [
-          3,
+          0,
           9
         ],
         "expert": [
-          3,
+          0,
           8
         ],
         "parks": [
@@ -486,24 +487,24 @@
       "vertical": "1,016 ft",
       "pass": "EPIC",
       "image": "images/crotched.jpg",
-      "conditions": "Variable Conditions",
+      "conditions": "Closed Today (Weather)",
       "snow24h": 2,
       "baseDepth": 6,
-      "trailsOpen": 4,
+      "trailsOpen": 0,
       "trailsTotal": 26,
-      "liftsOpen": 2,
+      "liftsOpen": 0,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          1,
+          0,
           7
         ],
         "intermediate": [
-          4,
+          0,
           25
         ],
         "expert": [
-          1,
+          0,
           7
         ],
         "parks": [
@@ -518,12 +519,7 @@
       "websiteUrl": "https://crotchedmtn.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [
-        "Galaxy",
-        "Launch Pad",
-        "Lower Meteor",
-        "Moonwalk"
-      ],
+      "openTrailNames": [],
       "openLiftNames": []
     },
     {
@@ -737,20 +733,20 @@
       "vertical": "169 ft",
       "pass": "INDEPENDENT",
       "image": "images/mcintyre.jpg",
-      "conditions": "Machine Groomed",
+      "conditions": "Closed Today (Weather)",
       "snow24h": 1,
       "baseDepth": 12,
-      "trailsOpen": 2,
+      "trailsOpen": 0,
       "trailsTotal": 11,
-      "liftsOpen": 2,
+      "liftsOpen": 0,
       "liftsTotal": 4,
       "breakdown": {
         "easy": [
-          1,
+          0,
           6
         ],
         "intermediate": [
-          1,
+          0,
           4
         ],
         "expert": [
