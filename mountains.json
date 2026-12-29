@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T23:30:53.679Z",
+  "lastUpdated": "2026-12-29T19:01:52.884Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -9,22 +9,22 @@
       "image": "images/cannon.jpg",
       "conditions": "Machine Groomed",
       "snow24h": 0,
-      "baseDepth": 16,
-      "trailsOpen": 0,
+      "baseDepth": 18,
+      "trailsOpen": 13,
       "trailsTotal": 98,
       "liftsOpen": 4,
       "liftsTotal": 9,
       "breakdown": {
         "easy": [
-          0,
+          3,
           20
         ],
         "intermediate": [
-          0,
+          6,
           45
         ],
         "expert": [
-          0,
+          4,
           32
         ],
         "parks": [
@@ -53,7 +53,7 @@
       "baseDepth": 24,
       "trailsOpen": 27,
       "trailsTotal": 73,
-      "liftsOpen": 8,
+      "liftsOpen": 9,
       "liftsTotal": 14,
       "breakdown": {
         "easy": [
@@ -142,24 +142,24 @@
       "vertical": "2,020 ft",
       "pass": "INDY",
       "image": "images/waterville.jpg",
-      "conditions": "Machine Groomed",
+      "conditions": "Closed Today (Weather)",
       "snow24h": 5,
       "baseDepth": 20,
-      "trailsOpen": 25,
+      "trailsOpen": 0,
       "trailsTotal": 62,
-      "liftsOpen": 5,
+      "liftsOpen": 0,
       "liftsTotal": 10,
       "breakdown": {
         "easy": [
-          4,
+          0,
           10
         ],
         "intermediate": [
-          15,
+          0,
           36
         ],
         "expert": [
-          6,
+          0,
           16
         ],
         "parks": [
@@ -186,21 +186,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 7,
       "baseDepth": 12,
-      "trailsOpen": 6,
+      "trailsOpen": 9,
       "trailsTotal": 48,
-      "liftsOpen": 3,
+      "liftsOpen": 2,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          1,
+          2,
           10
         ],
         "intermediate": [
-          6,
+          9,
           48
         ],
         "expert": [
-          2,
+          3,
           16
         ],
         "parks": [
@@ -217,11 +217,16 @@
       "lifts": [],
       "openTrailNames": [
         "Cat & Mouse",
+        "Upper Polecat",
+        "Cat Track",
         "Lower Lynx",
         "Middle Lynx",
         "Upper Lynx",
+        "Feline",
         "Lower Catenary",
-        "Lynx Lair"
+        "Lynx Lair",
+        "The Chute",
+        "Upper Wildcat"
       ],
       "openLiftNames": []
     },
@@ -362,7 +367,7 @@
       "vertical": "1,200 ft",
       "pass": "INDEPENDENT",
       "image": "images/cranmore.jpg",
-      "conditions": "Machine Groomed",
+      "conditions": "Wet Granular",
       "snow24h": 3,
       "baseDepth": 12,
       "trailsOpen": 7,
@@ -446,24 +451,24 @@
       "vertical": "770 ft",
       "pass": "INDY",
       "image": "images/pats-peak.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 2,
       "baseDepth": 18,
-      "trailsOpen": 0,
+      "trailsOpen": 9,
       "trailsTotal": 28,
-      "liftsOpen": 0,
+      "liftsOpen": 6,
       "liftsTotal": 11,
       "breakdown": {
         "easy": [
-          0,
+          4,
           11
         ],
         "intermediate": [
-          0,
+          3,
           9
         ],
         "expert": [
-          0,
+          3,
           8
         ],
         "parks": [
@@ -569,24 +574,24 @@
       "vertical": "350 ft",
       "pass": "INDY",
       "image": "images/king-pine.jpg",
-      "conditions": "Machine Groomed",
+      "conditions": "Closed Today (Weather)",
       "snow24h": 3,
       "baseDepth": 8,
-      "trailsOpen": 3,
+      "trailsOpen": 0,
       "trailsTotal": 17,
-      "liftsOpen": 2,
+      "liftsOpen": 0,
       "liftsTotal": 6,
       "breakdown": {
         "easy": [
-          1,
+          0,
           8
         ],
         "intermediate": [
-          1,
+          0,
           5
         ],
         "expert": [
-          1,
+          0,
           4
         ],
         "parks": [
@@ -733,20 +738,20 @@
       "vertical": "169 ft",
       "pass": "INDEPENDENT",
       "image": "images/mcintyre.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 1,
       "baseDepth": 12,
-      "trailsOpen": 0,
+      "trailsOpen": 2,
       "trailsTotal": 11,
-      "liftsOpen": 0,
+      "liftsOpen": 2,
       "liftsTotal": 4,
       "breakdown": {
         "easy": [
-          0,
+          1,
           6
         ],
         "intermediate": [
-          0,
+          1,
           4
         ],
         "expert": [
