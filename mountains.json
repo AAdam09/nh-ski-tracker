@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T20:57:29.573Z",
+  "lastUpdated": "2026-12-30T23:20:35.064Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -51,7 +51,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 12,
       "baseDepth": 24,
-      "trailsOpen": 27,
+      "trailsOpen": 29,
       "trailsTotal": 73,
       "liftsOpen": 9,
       "liftsTotal": 14,
@@ -65,7 +65,7 @@
           26
         ],
         "expert": [
-          6,
+          7,
           17
         ],
         "parks": [
@@ -123,8 +123,6 @@
       "lifts": [],
       "openTrailNames": [
         "Cascade",
-        "Big Ben",
-        "Bigger Ben",
         "Ben",
         "Outer Bounds",
         "High Ridge",
@@ -183,7 +181,7 @@
       "vertical": "2,112 ft",
       "pass": "EPIC",
       "image": "images/wildcat.jpg",
-      "conditions": "Machine Groomed",
+      "conditions": "Packed Powder",
       "snow24h": 7,
       "baseDepth": 12,
       "trailsOpen": 9,
@@ -222,11 +220,8 @@
         "Lower Lynx",
         "Middle Lynx",
         "Upper Lynx",
-        "Feline",
         "Lower Catenary",
-        "Lynx Lair",
-        "The Chute",
-        "Upper Wildcat"
+        "Lynx Lair"
       ],
       "openLiftNames": []
     },
@@ -311,6 +306,7 @@
       "lifts": [],
       "openTrailNames": [
         "Upper Gunsmoke",
+        "Upper Recoil",
         "Peepsight",
         "Middle Gunsmoke",
         "Lower Gunsmoke",
@@ -366,7 +362,7 @@
       "vertical": "1,200 ft",
       "pass": "INDEPENDENT",
       "image": "images/cranmore.jpg",
-      "conditions": "Wet Granular",
+      "conditions": "Machine Groomed",
       "snow24h": 3,
       "baseDepth": 12,
       "trailsOpen": 7,
@@ -491,24 +487,24 @@
       "vertical": "1,016 ft",
       "pass": "EPIC",
       "image": "images/crotched.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Variable Conditions",
       "snow24h": 2,
       "baseDepth": 6,
-      "trailsOpen": 0,
+      "trailsOpen": 5,
       "trailsTotal": 26,
-      "liftsOpen": 0,
+      "liftsOpen": 2,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          0,
+          1,
           7
         ],
         "intermediate": [
-          0,
+          5,
           25
         ],
         "expert": [
-          0,
+          1,
           7
         ],
         "parks": [
@@ -523,7 +519,13 @@
       "websiteUrl": "https://crotchedmtn.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [],
+      "openTrailNames": [
+        "Galaxy",
+        "Launch Pad",
+        "Lower Meteor",
+        "Moonwalk",
+        "Upper Meteor"
+      ],
       "openLiftNames": []
     },
     {
