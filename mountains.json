@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:20:35.064Z",
+  "lastUpdated": "2026-12-31T18:58:03.312Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -39,7 +39,9 @@
       "websiteUrl": "https://cannonmt.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [],
+      "openTrailNames": [
+        "Profile"
+      ],
       "openLiftNames": []
     },
     {
@@ -92,7 +94,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 18,
-      "trailsOpen": 14,
+      "trailsOpen": 12,
       "trailsTotal": 103,
       "liftsOpen": 5,
       "liftsTotal": 8,
@@ -102,11 +104,11 @@
           23
         ],
         "intermediate": [
-          6,
+          5,
           46
         ],
         "expert": [
-          4,
+          3,
           29
         ],
         "parks": [
@@ -123,6 +125,8 @@
       "lifts": [],
       "openTrailNames": [
         "Cascade",
+        "Big Ben",
+        "Bigger Ben",
         "Ben",
         "Outer Bounds",
         "High Ridge",
@@ -140,24 +144,24 @@
       "vertical": "2,020 ft",
       "pass": "INDY",
       "image": "images/waterville.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 20,
-      "trailsOpen": 0,
+      "trailsOpen": 25,
       "trailsTotal": 62,
-      "liftsOpen": 0,
+      "liftsOpen": 5,
       "liftsTotal": 10,
       "breakdown": {
         "easy": [
-          0,
+          4,
           10
         ],
         "intermediate": [
-          0,
+          15,
           36
         ],
         "expert": [
-          0,
+          6,
           16
         ],
         "parks": [
@@ -220,6 +224,7 @@
         "Lower Lynx",
         "Middle Lynx",
         "Upper Lynx",
+        "Lift Lion",
         "Lower Catenary",
         "Lynx Lair"
       ],
@@ -539,7 +544,7 @@
       "baseDepth": 50,
       "trailsOpen": 12,
       "trailsTotal": 45,
-      "liftsOpen": 3,
+      "liftsOpen": 4,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
@@ -575,24 +580,24 @@
       "vertical": "350 ft",
       "pass": "INDY",
       "image": "images/king-pine.jpg",
-      "conditions": "Closed Today (Weather)",
+      "conditions": "Machine Groomed",
       "snow24h": 3,
       "baseDepth": 8,
-      "trailsOpen": 0,
+      "trailsOpen": 3,
       "trailsTotal": 17,
-      "liftsOpen": 0,
+      "liftsOpen": 2,
       "liftsTotal": 6,
       "breakdown": {
         "easy": [
-          0,
+          1,
           8
         ],
         "intermediate": [
-          0,
+          1,
           5
         ],
         "expert": [
-          0,
+          1,
           4
         ],
         "parks": [
