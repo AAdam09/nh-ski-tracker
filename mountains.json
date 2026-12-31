@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T18:58:03.312Z",
+  "lastUpdated": "2026-12-31T20:41:16.081Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -10,7 +10,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 0,
       "baseDepth": 18,
-      "trailsOpen": 13,
+      "trailsOpen": 14,
       "trailsTotal": 98,
       "liftsOpen": 4,
       "liftsTotal": 9,
@@ -24,7 +24,7 @@
           45
         ],
         "expert": [
-          4,
+          5,
           32
         ],
         "parks": [
@@ -39,9 +39,7 @@
       "websiteUrl": "https://cannonmt.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [
-        "Profile"
-      ],
+      "openTrailNames": [],
       "openLiftNames": []
     },
     {
@@ -454,7 +452,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 2,
       "baseDepth": 18,
-      "trailsOpen": 9,
+      "trailsOpen": 11,
       "trailsTotal": 28,
       "liftsOpen": 6,
       "liftsTotal": 11,
@@ -464,7 +462,7 @@
           11
         ],
         "intermediate": [
-          3,
+          4,
           9
         ],
         "expert": [
@@ -542,21 +540,21 @@
       "conditions": "Groomed",
       "snow24h": 0,
       "baseDepth": 50,
-      "trailsOpen": 12,
+      "trailsOpen": 15,
       "trailsTotal": 45,
       "liftsOpen": 4,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          4,
+          5,
           14
         ],
         "intermediate": [
-          5,
+          6,
           17
         ],
         "expert": [
-          4,
+          5,
           14
         ],
         "parks": [
