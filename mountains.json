@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T20:41:16.081Z",
+  "lastUpdated": "2027-01-01T19:00:34.445Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -92,7 +92,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 5,
       "baseDepth": 18,
-      "trailsOpen": 12,
+      "trailsOpen": 14,
       "trailsTotal": 103,
       "liftsOpen": 5,
       "liftsTotal": 8,
@@ -102,11 +102,11 @@
           23
         ],
         "intermediate": [
-          5,
+          6,
           46
         ],
         "expert": [
-          3,
+          4,
           29
         ],
         "parks": [
@@ -183,9 +183,9 @@
       "vertical": "2,112 ft",
       "pass": "EPIC",
       "image": "images/wildcat.jpg",
-      "conditions": "Packed Powder",
+      "conditions": "Machine Groomed",
       "snow24h": 7,
-      "baseDepth": 12,
+      "baseDepth": 14,
       "trailsOpen": 9,
       "trailsTotal": 48,
       "liftsOpen": 2,
@@ -217,6 +217,7 @@
       "lifts": [],
       "openTrailNames": [
         "Cat & Mouse",
+        "Snow Cat Slope",
         "Upper Polecat",
         "Cat Track",
         "Lower Lynx",
@@ -307,15 +308,7 @@
       "websiteUrl": "https://gunstock.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [
-        "Upper Gunsmoke",
-        "Upper Recoil",
-        "Peepsight",
-        "Middle Gunsmoke",
-        "Lower Gunsmoke",
-        "Musket",
-        "Upper Trigger"
-      ],
+      "openTrailNames": [],
       "openLiftNames": []
     },
     {
@@ -409,7 +402,7 @@
       "conditions": "Machine Groomed",
       "snow24h": 3,
       "baseDepth": 50,
-      "trailsOpen": 10,
+      "trailsOpen": 11,
       "trailsTotal": 57,
       "liftsOpen": 3,
       "liftsTotal": 5,
@@ -419,7 +412,7 @@
           16
         ],
         "intermediate": [
-          4,
+          5,
           25
         ],
         "expert": [
@@ -493,21 +486,21 @@
       "conditions": "Variable Conditions",
       "snow24h": 2,
       "baseDepth": 6,
-      "trailsOpen": 5,
+      "trailsOpen": 7,
       "trailsTotal": 26,
-      "liftsOpen": 2,
+      "liftsOpen": 3,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
-          1,
+          2,
           7
         ],
         "intermediate": [
-          5,
+          7,
           25
         ],
         "expert": [
-          1,
+          2,
           7
         ],
         "parks": [
@@ -527,7 +520,9 @@
         "Launch Pad",
         "Lower Meteor",
         "Moonwalk",
-        "Upper Meteor"
+        "Upper Meteor",
+        "Cosmic Blast",
+        "Satellite Summit"
       ],
       "openLiftNames": []
     },
@@ -542,7 +537,7 @@
       "baseDepth": 50,
       "trailsOpen": 15,
       "trailsTotal": 45,
-      "liftsOpen": 4,
+      "liftsOpen": 5,
       "liftsTotal": 5,
       "breakdown": {
         "easy": [
