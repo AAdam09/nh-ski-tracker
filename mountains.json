@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T19:00:34.445Z",
+  "lastUpdated": "2027-01-01T21:00:42.711Z",
   "mountains": [
     {
       "name": "Cannon Mountain",
@@ -279,17 +279,17 @@
       "conditions": "Machine Groomed",
       "snow24h": 0,
       "baseDepth": 24,
-      "trailsOpen": 7,
+      "trailsOpen": 9,
       "trailsTotal": 49,
       "liftsOpen": 4,
       "liftsTotal": 8,
       "breakdown": {
         "easy": [
-          1,
+          2,
           9
         ],
         "intermediate": [
-          4,
+          5,
           28
         ],
         "expert": [
@@ -308,7 +308,17 @@
       "websiteUrl": "https://gunstock.com",
       "trails": [],
       "lifts": [],
-      "openTrailNames": [],
+      "openTrailNames": [
+        "Upper Gunsmoke",
+        "Upper Recoil",
+        "Peepsight",
+        "Middle Gunsmoke",
+        "Lower Gunsmoke",
+        "Musket",
+        "Middle Recoil",
+        "Lower Recoil",
+        "Upper Trigger"
+      ],
       "openLiftNames": []
     },
     {
@@ -445,21 +455,21 @@
       "conditions": "Machine Groomed",
       "snow24h": 2,
       "baseDepth": 18,
-      "trailsOpen": 11,
+      "trailsOpen": 14,
       "trailsTotal": 28,
-      "liftsOpen": 6,
+      "liftsOpen": 7,
       "liftsTotal": 11,
       "breakdown": {
         "easy": [
-          4,
+          6,
           11
         ],
         "intermediate": [
-          4,
+          5,
           9
         ],
         "expert": [
-          3,
+          4,
           8
         ],
         "parks": [
